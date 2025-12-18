@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "imgui_sequencer.dir\\Debug\\imgui_neo_internal.obj",
+            "outputs": [
+                "C:\\Users\\Vlais\\Desktop\\Prakt2.11\\build\\Debug\\imgui_sequencer.pdb",
+                "imgui_sequencer.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

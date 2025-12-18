@@ -1,0 +1,10 @@
+^C:\USERS\VLAIS\DESKTOP\PRAKT2.11\BUILD\_DEPS\GLFW-SRC\SRC\CMAKELISTS.TXT
+setlocal
+"D:\vs code\bin\cmake.exe" -SC:/Users/Vlais/Desktop/Prakt2.11/vsa -BC:/Users/Vlais/Desktop/Prakt2.11/build --check-stamp-file C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/glfw-build/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

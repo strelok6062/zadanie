@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\1750a87b77a0cbf21dc6b4479410a5a2\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A36F6EA2-6432-3D36-BC51-254D2942037E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

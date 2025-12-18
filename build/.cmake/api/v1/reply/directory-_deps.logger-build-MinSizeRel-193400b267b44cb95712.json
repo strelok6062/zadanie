@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/logger-build",
+		"source" : "C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/logger-src"
+	}
+}

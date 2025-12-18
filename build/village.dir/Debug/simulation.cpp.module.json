@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "village.dir\\Debug\\simulation.obj",
+            "outputs": [
+                "C:\\Users\\Vlais\\Desktop\\Prakt2.11\\build\\village.dir\\Debug\\vc143.pdb",
+                "village.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

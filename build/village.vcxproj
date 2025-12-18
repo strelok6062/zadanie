@@ -1,0 +1,422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9C43E07C-C3AD-3E31-9BB4-473FA88205EE}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>village</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">village.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">village</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">village.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">village</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">village.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">village</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">village.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">village</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>Debug\imgui.lib;_deps\glm-build\glm\Debug\glm.lib;_deps\logger-build\Debug\spdlogd.lib;Debug\imgui_sequencer.lib;_deps\glfw-build\src\Debug\glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Vlais/Desktop/Prakt2.11/build/Debug/village.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Vlais/Desktop/Prakt2.11/build/Debug/village.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>Release\imgui.lib;_deps\glm-build\glm\Release\glm.lib;_deps\logger-build\Release\spdlog.lib;Release\imgui_sequencer.lib;_deps\glfw-build\src\Release\glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Vlais/Desktop/Prakt2.11/build/Release/village.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Vlais/Desktop/Prakt2.11/build/Release/village.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>MinSizeRel\imgui.lib;_deps\glm-build\glm\MinSizeRel\glm.lib;_deps\logger-build\MinSizeRel\spdlog.lib;MinSizeRel\imgui_sequencer.lib;_deps\glfw-build\src\MinSizeRel\glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Vlais/Desktop/Prakt2.11/build/MinSizeRel/village.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Vlais/Desktop/Prakt2.11/build/MinSizeRel/village.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Vlais\Desktop\Prakt2.11\vsa\src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\imgui-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-src\include;C:\Users\Vlais\Desktop\Prakt2.11\vsa\libs\sequencer;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-src;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\include;C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>RelWithDebInfo\imgui.lib;_deps\glm-build\glm\RelWithDebInfo\glm.lib;_deps\logger-build\RelWithDebInfo\spdlog.lib;RelWithDebInfo\imgui_sequencer.lib;_deps\glfw-build\src\RelWithDebInfo\glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Vlais/Desktop/Prakt2.11/build/RelWithDebInfo/village.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Vlais/Desktop/Prakt2.11/build/RelWithDebInfo/village.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Vlais/Desktop/Prakt2.11/vsa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"D:\vs code\bin\cmake.exe" -SC:/Users/Vlais/Desktop/Prakt2.11/vsa -BC:/Users/Vlais/Desktop/Prakt2.11/build --check-stamp-file C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCXXCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeRCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeSystem.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\dependencies.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\imgui.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeRCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\PatchInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\RepositoryInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\UpdateInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitclone.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitupdate.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\stepscript.cmake.in;D:\vs code\share\cmake-3.31\Modules\FetchContent.cmake;D:\vs code\share\cmake-3.31\Modules\FindGit.cmake;D:\vs code\share\cmake-3.31\Modules\FindOpenGL.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageMessage.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Vlais/Desktop/Prakt2.11/vsa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"D:\vs code\bin\cmake.exe" -SC:/Users/Vlais/Desktop/Prakt2.11/vsa -BC:/Users/Vlais/Desktop/Prakt2.11/build --check-stamp-file C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCXXCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeRCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeSystem.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\dependencies.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\imgui.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeRCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\PatchInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\RepositoryInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\UpdateInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitclone.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitupdate.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\stepscript.cmake.in;D:\vs code\share\cmake-3.31\Modules\FetchContent.cmake;D:\vs code\share\cmake-3.31\Modules\FindGit.cmake;D:\vs code\share\cmake-3.31\Modules\FindOpenGL.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageMessage.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Vlais/Desktop/Prakt2.11/vsa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"D:\vs code\bin\cmake.exe" -SC:/Users/Vlais/Desktop/Prakt2.11/vsa -BC:/Users/Vlais/Desktop/Prakt2.11/build --check-stamp-file C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCXXCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeRCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeSystem.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\dependencies.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\imgui.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeRCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\PatchInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\RepositoryInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\UpdateInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitclone.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitupdate.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\stepscript.cmake.in;D:\vs code\share\cmake-3.31\Modules\FetchContent.cmake;D:\vs code\share\cmake-3.31\Modules\FindGit.cmake;D:\vs code\share\cmake-3.31\Modules\FindOpenGL.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageMessage.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Vlais/Desktop/Prakt2.11/vsa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"D:\vs code\bin\cmake.exe" -SC:/Users/Vlais/Desktop/Prakt2.11/vsa -BC:/Users/Vlais/Desktop/Prakt2.11/build --check-stamp-file C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeCXXCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeRCCompiler.cmake;C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\3.31.4\CMakeSystem.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\dependencies.cmake;C:\Users\Vlais\Desktop\Prakt2.11\vsa\cmake\imgui.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeRCInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;D:\vs code\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\PatchInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\RepositoryInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\UpdateInfo.txt.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitclone.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\gitupdate.cmake.in;D:\vs code\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake;D:\vs code\share\cmake-3.31\Modules\ExternalProject\stepscript.cmake.in;D:\vs code\share\cmake-3.31\Modules\FetchContent.cmake;D:\vs code\share\cmake-3.31\Modules\FindGit.cmake;D:\vs code\share\cmake-3.31\Modules\FindOpenGL.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;D:\vs code\share\cmake-3.31\Modules\FindPackageMessage.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\Windows.cmake;D:\vs code\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Vlais\Desktop\Prakt2.11\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\main.cpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village_app.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village_app.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\renderer.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\renderer.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\tools\logger.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\tools\logger.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\window.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\window.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\test_window.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\test_window.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_controller.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_controller.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_config.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_config.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_data.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\simulation\simulation_data.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\main_window.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\main_window.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\configuration_window.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\ui\configuration_window.hpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\resident.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_baker.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_baker.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_blacksmith.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_blacksmith.hpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\tool.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\tools\tool_sickle.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\tools\tool_sickle.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\tools\tool_triphammer.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\tools\tool_triphammer.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\storage.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\storage.hpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\material.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\materials\material_metal_ore.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\materials\material_metal_ore.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\materials\material_wheat.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\materials\material_wheat.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_miner.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\residents\resident_miner.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\dishes\dish_bread.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\dishes\dish_bread.hpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\dish.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village_builder.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village_builder.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village_factory.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\village_factory.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\entities_registry.cpp" />
+    <ClInclude Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\entities_registry.hpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\entities_registrator.cpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\items\items_registry.cpp" />
+    <ClCompile Include="C:\Users\Vlais\Desktop\Prakt2.11\vsa\src\village\items\items_registrator.cpp" />
+    <Natvis Include="C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\json-src\nlohmann_json.natvis">
+    </Natvis>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Vlais\Desktop\Prakt2.11\build\ZERO_CHECK.vcxproj">
+      <Project>{4FBA3B67-5987-3D5B-8C99-6F204180D132}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glfw-build\src\glfw.vcxproj">
+      <Project>{FEEA6C25-324F-37A9-871D-C2767899F332}</Project>
+      <Name>glfw</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\glm-build\glm\glm.vcxproj">
+      <Project>{EF9CB585-0F66-335B-957D-4733F24204CF}</Project>
+      <Name>glm</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Vlais\Desktop\Prakt2.11\build\imgui.vcxproj">
+      <Project>{59B47F36-FDE3-3524-BDCE-1E722348E57A}</Project>
+      <Name>imgui</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Vlais\Desktop\Prakt2.11\build\_deps\logger-build\spdlog.vcxproj">
+      <Project>{3B390A5B-3422-3C9C-856A-59E6FF73A7A8}</Project>
+      <Name>spdlog</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

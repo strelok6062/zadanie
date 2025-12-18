@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/json-src/CMakeLists.txt
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/json-src/cmake/config.cmake.in
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/json-src/cmake/nlohmann_jsonConfigVersion.cmake.in
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/json-src/cmake/pkg-config.pc.in
+D:/vs code/share/cmake-3.31/Modules/CMakePackageConfigHelpers.cmake
+D:/vs code/share/cmake-3.31/Modules/ExternalProject.cmake
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake
+D:/vs code/share/cmake-3.31/Modules/GNUInstallDirs.cmake
+D:/vs code/share/cmake-3.31/Modules/WriteBasicConfigVersionFile.cmake

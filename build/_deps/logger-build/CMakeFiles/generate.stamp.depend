@@ -1,0 +1,12 @@
+# CMake generation dependency list for this directory.
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/logger-src/CMakeLists.txt
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/logger-src/cmake/ide.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/logger-src/cmake/utils.cmake
+D:/vs code/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake
+D:/vs code/share/cmake-3.31/Modules/CheckIncludeFile.cmake
+D:/vs code/share/cmake-3.31/Modules/CheckLibraryExists.cmake
+D:/vs code/share/cmake-3.31/Modules/CheckSymbolExists.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageMessage.cmake
+D:/vs code/share/cmake-3.31/Modules/FindThreads.cmake
+D:/vs code/share/cmake-3.31/Modules/GNUInstallDirs.cmake

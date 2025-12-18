@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+C:/Users/Vlais/Desktop/Prakt2.11/build/_deps/glfw-src/docs/CMakeLists.txt
+D:/vs code/share/cmake-3.31/Modules/FindDoxygen.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageMessage.cmake

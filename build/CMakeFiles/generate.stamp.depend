@@ -1,0 +1,45 @@
+# CMake generation dependency list for this directory.
+C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/3.31.4/CMakeCCompiler.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/3.31.4/CMakeCXXCompiler.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/3.31.4/CMakeRCCompiler.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/build/CMakeFiles/3.31.4/CMakeSystem.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/vsa/CMakeLists.txt
+C:/Users/Vlais/Desktop/Prakt2.11/vsa/cmake/dependencies.cmake
+C:/Users/Vlais/Desktop/Prakt2.11/vsa/cmake/imgui.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeCInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeCXXInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeGenericSystem.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeRCInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake
+D:/vs code/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/vs code/share/cmake-3.31/Modules/Compiler/MSVC-C.cmake
+D:/vs code/share/cmake-3.31/Modules/Compiler/MSVC-CXX.cmake
+D:/vs code/share/cmake-3.31/Modules/Compiler/MSVC.cmake
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/gitclone.cmake.in
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/gitupdate.cmake.in
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake
+D:/vs code/share/cmake-3.31/Modules/ExternalProject/stepscript.cmake.in
+D:/vs code/share/cmake-3.31/Modules/FetchContent.cmake
+D:/vs code/share/cmake-3.31/Modules/FindGit.cmake
+D:/vs code/share/cmake-3.31/Modules/FindOpenGL.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+D:/vs code/share/cmake-3.31/Modules/FindPackageMessage.cmake
+D:/vs code/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/Internal/CMakeCXXLinkerInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-C.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Windows-MSVC-C.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Windows-MSVC-CXX.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Windows-MSVC.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/Windows.cmake
+D:/vs code/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake
